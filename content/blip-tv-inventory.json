@@ -1,0 +1,1411 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-03T15:54:30.281930",
+    "total_unique_videos": 66,
+    "total_url_references": 71,
+    "resolved_count": 27,
+    "by_method": {
+      "missing": 39,
+      "ia-blip-collection": 25,
+      "archive-org-upload": 2
+    }
+  },
+  "videos": [
+    {
+      "key": "Insurgent-FrankChuWordsOfWisdom-324",
+      "handle": "Insurgent",
+      "title_slug": "FrankChuWordsOfWisdom",
+      "blip_id": "324",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-FrankChuWordsOfWisdom324.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-10-14-frank-chu-words-of-wisdom.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-ThePhoenix-446",
+      "handle": "Insurgent",
+      "title_slug": "ThePhoenix",
+      "blip_id": "446",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-ThePhoenix446.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-10-14-the-phoenix.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-SanFranciscoAntiWarMarchS-24489",
+      "handle": "Insurgent",
+      "title_slug": "SanFranciscoAntiWarMarchS",
+      "blip_id": "24489",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SanFranciscoAntiWarMarchS24489.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-10-21-post-129.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-citiZineMashUp-778",
+      "handle": "Insurgent",
+      "title_slug": "citiZineMashUp",
+      "blip_id": "778",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-citiZineMashUp778.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-10-25-citizine-mash-up.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-ADisturbingBushism-598",
+      "handle": "Insurgent",
+      "title_slug": "ADisturbingBushism",
+      "blip_id": "598",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-ADisturbingBushism598.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-10-28-113053260368862320.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-HalloweenInTheCastro-476",
+      "handle": "Insurgent",
+      "title_slug": "HalloweenInTheCastro",
+      "blip_id": "476",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-HalloweenInTheCastro476.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-11-07-post-133.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-HalloweenInTheCastro476",
+        "title": "Halloween in the Castro",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community",
+          "fav-jfsumma"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-HalloweenInTheCastro476",
+        "detailsUrl": "https://archive.org/details/Insurgent-HalloweenInTheCastro476",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-HalloweenInTheCastro476"
+      }
+    },
+    {
+      "key": "Insurgent-MyResponseToBillOReilly-839",
+      "handle": "Insurgent",
+      "title_slug": "MyResponseToBillOReilly",
+      "blip_id": "839",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-MyResponseToBillOReilly839.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-11-12-my-response-to-bill-o-reilly.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-MyResponseToBillOReilly839",
+        "title": "My Response to Bill O' Reilly",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-MyResponseToBillOReilly839",
+        "detailsUrl": "https://archive.org/details/Insurgent-MyResponseToBillOReilly839",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-MyResponseToBillOReilly839"
+      }
+    },
+    {
+      "key": "Insurgent-TheMeadowARenaissanceBattleground-189",
+      "handle": "Insurgent",
+      "title_slug": "TheMeadowARenaissanceBattleground",
+      "blip_id": "189",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-TheMeadowARenaissanceBattleground189.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-11-15-the-meadow-a-renaissance-battleground.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-TheMeadowARenaissanceBattleground189",
+        "title": "The Meadow: A Renaissance Battleground",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-TheMeadowARenaissanceBattleground189",
+        "detailsUrl": "https://archive.org/details/Insurgent-TheMeadowARenaissanceBattleground189",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-TheMeadowARenaissanceBattleground189"
+      }
+    },
+    {
+      "key": "Insurgent-BlinkAPhotomontage-777",
+      "handle": "Insurgent",
+      "title_slug": "BlinkAPhotomontage",
+      "blip_id": "777",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-BlinkAPhotomontage777.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-11-20-blink-a-photo-montage.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-BlinkAPhotomontage777",
+        "title": "Blink: A Photo-montage",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-BlinkAPhotomontage777",
+        "detailsUrl": "https://archive.org/details/Insurgent-BlinkAPhotomontage777",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-BlinkAPhotomontage777"
+      }
+    },
+    {
+      "key": "Insurgent-TheBusySignal-206",
+      "handle": "Insurgent",
+      "title_slug": "TheBusySignal",
+      "blip_id": "206",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-TheBusySignal206.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-12-01-post-138.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-LetterToTheAmericanPeopleCommuniqueNo-7549",
+      "handle": "Insurgent",
+      "title_slug": "LetterToTheAmericanPeopleCommuniqueNo",
+      "blip_id": "7549",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-LetterToTheAmericanPeopleCommuniqueNo7549.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-12-01-post-141.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-CollegeNotCombatReliefNotWar-248",
+      "handle": "Insurgent",
+      "title_slug": "CollegeNotCombatReliefNotWar",
+      "blip_id": "248",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-CollegeNotCombatReliefNotWar248.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-12-11-college-not-combat-relief-not-war.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-CollegeNotCombatReliefNotWar248",
+        "title": "College Not Combat: Relief Not War",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-CollegeNotCombatReliefNotWar248",
+        "detailsUrl": "https://archive.org/details/Insurgent-CollegeNotCombatReliefNotWar248",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-CollegeNotCombatReliefNotWar248"
+      }
+    },
+    {
+      "key": "Insurgent-InterviewWithMarkHertsgaard-242",
+      "handle": "Insurgent",
+      "title_slug": "InterviewWithMarkHertsgaard",
+      "blip_id": "242",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-InterviewWithMarkHertsgaard242.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2005-12-14-interview-with-mark-hertsgaard.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-LetsMakeHashMorroccanStyle-313",
+      "handle": "Insurgent",
+      "title_slug": "LetsMakeHashMorroccanStyle",
+      "blip_id": "313",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-LetsMakeHashMorroccanStyle313.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-01-08-lets-make-hash-morroccan-style.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-LetsMakeHashMorroccanStyle313",
+        "title": "Let's Make Hash: Morroccan Style",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-LetsMakeHashMorroccanStyle313",
+        "detailsUrl": "https://archive.org/details/Insurgent-LetsMakeHashMorroccanStyle313",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-LetsMakeHashMorroccanStyle313"
+      }
+    },
+    {
+      "key": "Insurgent-GrandJuryUpdate-798",
+      "handle": "Insurgent",
+      "title_slug": "GrandJuryUpdate",
+      "blip_id": "798",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-GrandJuryUpdate798.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-02-16-grand-jury-update.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-GrandJuryUpdate798",
+        "title": "Grand Jury Update",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-GrandJuryUpdate798",
+        "detailsUrl": "https://archive.org/details/Insurgent-GrandJuryUpdate798",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-GrandJuryUpdate798"
+      }
+    },
+    {
+      "key": "Insurgent-SFAntiWarDemonstrationMarch20th-2006953",
+      "handle": "Insurgent",
+      "title_slug": "SFAntiWarDemonstrationMarch20th",
+      "blip_id": "2006953",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SFAntiWarDemonstrationMarch20th2006953.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-03-23-march-20th-san-francisco-anti-war-demonstration.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-LatestGrandJuryUpdate-686",
+      "handle": "Insurgent",
+      "title_slug": "LatestGrandJuryUpdate",
+      "blip_id": "686",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-LatestGrandJuryUpdate686.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-03-30-latest-grand-jury-update.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-LatestGrandJuryUpdate686",
+        "title": "Latest Grand Jury Update",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-LatestGrandJuryUpdate686",
+        "detailsUrl": "https://archive.org/details/Insurgent-LatestGrandJuryUpdate686",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-LatestGrandJuryUpdate686"
+      }
+    },
+    {
+      "key": "Insurgent-PressConferenceForHearingToQuashGrandJury-680",
+      "handle": "Insurgent",
+      "title_slug": "PressConferenceForHearingToQuashGrandJury",
+      "blip_id": "680",
+      "urls": [
+        "https://insurgent.blip.tv/file/get/Insurgent-PressConferenceForHearingToQuashGrandJury680.mov",
+        "http://insurgent.blip.tv/file/get/Insurgent-PressConferenceForHearingToQuashGrandJury680.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-03-30-press-conference-for-hearing-to-quash-grand-jury.mdx",
+        "content/archive/freejosh/page-press.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-PressConferenceForHearingToQuashGrandJury680",
+        "title": "Press Conference For Hearing to Quash Grand Jury",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-PressConferenceForHearingToQuashGrandJury680",
+        "detailsUrl": "https://archive.org/details/Insurgent-PressConferenceForHearingToQuashGrandJury680",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-PressConferenceForHearingToQuashGrandJury680"
+      }
+    },
+    {
+      "key": "Insurgent-VideobloggingWeek2006Day1WhatsInAnEditPart1Of-2173",
+      "handle": "Insurgent",
+      "title_slug": "VideobloggingWeek2006Day1WhatsInAnEditPart1Of",
+      "blip_id": "2173",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-VideobloggingWeek2006Day1WhatsInAnEditPart1Of2173.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-04-01-post-166.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-VideobloggingWeek2006Day1WhatsInAnEditPart1Of2173",
+        "title": "Videoblogging Week 2006 (Day 1): What's in an Edit? (Part 1 of 2)",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-VideobloggingWeek2006Day1WhatsInAnEditPart1Of2173",
+        "detailsUrl": "https://archive.org/details/Insurgent-VideobloggingWeek2006Day1WhatsInAnEditPart1Of2173",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-VideobloggingWeek2006Day1WhatsInAnEditPart1Of2173"
+      }
+    },
+    {
+      "key": "Insurgent-SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay-3151",
+      "handle": "Insurgent",
+      "title_slug": "SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay",
+      "blip_id": "3151",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay3151.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-04-01-post-169.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay3151",
+        "title": "San Francisco International Film Festival Press Kick-Off (Videoblogging Week - Day 3)",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay3151",
+        "detailsUrl": "https://archive.org/details/Insurgent-SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay3151",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-SanFranciscoInternationalFilmFestivalPressKickOffVideobloggingWeekDay3151"
+      }
+    },
+    {
+      "key": "Insurgent-VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek-191",
+      "handle": "Insurgent",
+      "title_slug": "VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek",
+      "blip_id": "191",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek191.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-04-04-vlogging-goes-meta-a-visit-to-a-medical-cannibus-club-day-2-of-videoblogging-week.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek191",
+        "title": "Vlogging Goes Meta: A Visit to a Medical Cannibus Club (Day 2 of Videoblogging Week)",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek191",
+        "detailsUrl": "https://archive.org/details/Insurgent-VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek191",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-VloggingGoesMetaAVisitToAMedicalCannibusClubDay2OfVideobloggingWeek191"
+      }
+    },
+    {
+      "key": "Insurgent-SFIFFPrePartyStreetFight-295",
+      "handle": "Insurgent",
+      "title_slug": "SFIFFPrePartyStreetFight",
+      "blip_id": "295",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SFIFFPrePartyStreetFight295.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-04-18-sfiff-pre-festival-party-street-fight.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-SFIFFPrePartyStreetFight295",
+        "title": "SFIFF Pre-Party: Street Fight",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-SFIFFPrePartyStreetFight295",
+        "detailsUrl": "https://archive.org/details/Insurgent-SFIFFPrePartyStreetFight295",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-SFIFFPrePartyStreetFight295"
+      }
+    },
+    {
+      "key": "Insurgent-SFIFFPressKickOffQADay4OfVideobloggingWeek-2006698",
+      "handle": "Insurgent",
+      "title_slug": "SFIFFPressKickOffQADay4OfVideobloggingWeek",
+      "blip_id": "2006698",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SFIFFPressKickOffQADay4OfVideobloggingWeek2006698.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-04-18-sfiff-press-conference-qa.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-SFIFFPressKickOffQADay4OfVideobloggingWeek2006698",
+        "title": "SFIFF Press Kick-Off Q & A (Day 4 of Videoblogging Week2006)",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-SFIFFPressKickOffQADay4OfVideobloggingWeek2006698",
+        "detailsUrl": "https://archive.org/details/Insurgent-SFIFFPressKickOffQADay4OfVideobloggingWeek2006698",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-SFIFFPressKickOffQADay4OfVideobloggingWeek2006698"
+      }
+    },
+    {
+      "key": "Insurgent-TheDignityOfTheNobodies-347",
+      "handle": "Insurgent",
+      "title_slug": "TheDignityOfTheNobodies",
+      "blip_id": "347",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-TheDignityOfTheNobodies347.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-04-27-sfiff-the-dignity-of-the-nobodies.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-IndependentJournalistBillCarpenterAssaultedByANSWERSecurity-894",
+      "handle": "Insurgent",
+      "title_slug": "IndependentJournalistBillCarpenterAssaultedByANSWERSecurity",
+      "blip_id": "894",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-IndependentJournalistBillCarpenterAssaultedByANSWERSecurity894.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-05-01-independent-journalist-bill-carpenter-assaulted-by-answer-security.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-IndependentJournalistBillCarpenterAssaultedByANSWERSecurity894",
+        "title": "Independent Journalist Bill Carpenter Assaulted by ANSWER Security",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-IndependentJournalistBillCarpenterAssaultedByANSWERSecurity894",
+        "detailsUrl": "https://archive.org/details/Insurgent-IndependentJournalistBillCarpenterAssaultedByANSWERSecurity894",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-IndependentJournalistBillCarpenterAssaultedByANSWERSecurity894"
+      }
+    },
+    {
+      "key": "Insurgent-May1stMorning-502",
+      "handle": "Insurgent",
+      "title_slug": "May1stMorning",
+      "blip_id": "502",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-May1stMorning502.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-05-03-post-181.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-May1stMorning502",
+        "title": "San Francisco: A Day Without an Immigrant (Early Morning Mayday)",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-May1stMorning502",
+        "detailsUrl": "https://archive.org/details/Insurgent-May1stMorning502",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-May1stMorning502"
+      }
+    },
+    {
+      "key": "Insurgent-CollaborativeArtsInsurgency-937",
+      "handle": "Insurgent",
+      "title_slug": "CollaborativeArtsInsurgency",
+      "blip_id": "937",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-CollaborativeArtsInsurgency937.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-05-22-collaborative-arts-insurgency.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-CollaborativeArtsInsurgency937",
+        "title": "Collaborative Arts Insurgency",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-CollaborativeArtsInsurgency937",
+        "detailsUrl": "https://archive.org/details/Insurgent-CollaborativeArtsInsurgency937",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-CollaborativeArtsInsurgency937"
+      }
+    },
+    {
+      "key": "Insurgent-HuntersPointPowerPlant-984",
+      "handle": "Insurgent",
+      "title_slug": "HuntersPointPowerPlant",
+      "blip_id": "984",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-HuntersPointPowerPlant984.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-05-25-hunters-point-power-plant.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-HuntersPointPowerPlant984",
+        "title": "Hunter's Point Power Plant",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-HuntersPointPowerPlant984",
+        "detailsUrl": "https://archive.org/details/Insurgent-HuntersPointPowerPlant984",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-HuntersPointPowerPlant984"
+      }
+    },
+    {
+      "key": "Ryanne-VloggerconTheUndiscoveredCountry-833",
+      "handle": "Ryanne",
+      "title_slug": "VloggerconTheUndiscoveredCountry",
+      "blip_id": "833",
+      "urls": [
+        "https://vloggercon.blip.tv/file/get/Ryanne-VloggerconTheUndiscoveredCountry833.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-06-01-post-199.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Ryanne-VloggerconTheUndiscoveredCountry833",
+        "title": "Vloggercon: The Undiscovered Country",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Ryanne-VloggerconTheUndiscoveredCountry833",
+        "detailsUrl": "https://archive.org/details/Ryanne-VloggerconTheUndiscoveredCountry833",
+        "thumbnailUrl": "https://archive.org/services/img/Ryanne-VloggerconTheUndiscoveredCountry833"
+      }
+    },
+    {
+      "key": "Insurgent-DontGetLeftBehind-423",
+      "handle": "Insurgent",
+      "title_slug": "DontGetLeftBehind",
+      "blip_id": "423",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-DontGetLeftBehind423.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-06-29-dont-get-left-behind.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-DontGetLeftBehind423",
+        "title": "Don't Get Left Behind",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-DontGetLeftBehind423",
+        "detailsUrl": "https://archive.org/details/Insurgent-DontGetLeftBehind423",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-DontGetLeftBehind423"
+      }
+    },
+    {
+      "key": "Insurgent-GrandJuryUpdate-768",
+      "handle": "Insurgent",
+      "title_slug": "GrandJuryUpdate",
+      "blip_id": "768",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-GrandJuryUpdate768.mp3",
+        "http://blip.tv/file/get/Insurgent-GrandJuryUpdate768.mp3"
+      ],
+      "formats": [
+        "mp3"
+      ],
+      "source_posts": [
+        "content/archive/2006-07-10-grand-jury-update-2.mdx",
+        "content/archive/freejosh/page-press.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-GrandJuryUpdate768",
+        "title": "Grand Jury Update",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_audio"
+        ],
+        "mediatype": "audio",
+        "embedUrl": "https://archive.org/embed/Insurgent-GrandJuryUpdate768",
+        "detailsUrl": "https://archive.org/details/Insurgent-GrandJuryUpdate768",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-GrandJuryUpdate768"
+      }
+    },
+    {
+      "key": "Jaydedman-JoshWolfGoesToCourt-613",
+      "handle": "Jaydedman",
+      "title_slug": "JoshWolfGoesToCourt",
+      "blip_id": "613",
+      "urls": [
+        "https://blip.tv/file/get/Jaydedman-JoshWolfGoesToCourt613.mov",
+        "http://blip.tv/file/get/Jaydedman-JoshWolfGoesToCourt613.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-07-31-civil-contempt-hearing-today.mdx",
+        "content/archive/freejosh/page-press.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Jaydedman-JoshWolfGoesToCourt613",
+        "title": "Josh Wolf goes to court",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community",
+          "fav-shaysreblog"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Jaydedman-JoshWolfGoesToCourt613",
+        "detailsUrl": "https://archive.org/details/Jaydedman-JoshWolfGoesToCourt613",
+        "thumbnailUrl": "https://archive.org/services/img/Jaydedman-JoshWolfGoesToCourt613"
+      }
+    },
+    {
+      "key": "Insurgent-AnotherVisitToPrison-556",
+      "handle": "Insurgent",
+      "title_slug": "AnotherVisitToPrison",
+      "blip_id": "556",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-AnotherVisitToPrison556.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-09-20-another-visit-to-prison.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-AnotherVisitToPrison556",
+        "title": "Another Visit to Prison...",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "bliptv",
+          "vlogs"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-AnotherVisitToPrison556",
+        "detailsUrl": "https://archive.org/details/Insurgent-AnotherVisitToPrison556",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-AnotherVisitToPrison556"
+      }
+    },
+    {
+      "key": "Insurgent-JaneKimForSchoolBoard-76509",
+      "handle": "Insurgent",
+      "title_slug": "JaneKimForSchoolBoard",
+      "blip_id": "76509",
+      "urls": [
+        "https://blip.tv/file/76509?filename=Insurgent-JaneKimForSchoolBoard867.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2006-10-26-jane-kim-for-school-board.mdx"
+      ]
+    },
+    {
+      "key": "Njvegan-TheUnitedStatesVsJoshWolf-312",
+      "handle": "Njvegan",
+      "title_slug": "TheUnitedStatesVsJoshWolf",
+      "blip_id": "312",
+      "urls": [
+        "https://blip.tv/file/get/Njvegan-TheUnitedStatesVsJoshWolf312.flv",
+        "https://blip.tv/file/get/Njvegan-TheUnitedStatesVsJoshWolf312.mov"
+      ],
+      "formats": [
+        "flv",
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-02-14-post-309.mdx",
+        "content/archive/2007-04-06-post-326.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-1YearAgo-133",
+      "handle": "Insurgent",
+      "title_slug": "1YearAgo",
+      "blip_id": "133",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-1YearAgo133.flv",
+        "http://blip.tv/file/get/Insurgent-1YearAgo133.mov"
+      ],
+      "formats": [
+        "flv",
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-04-03-post-324.mdx",
+        "content/archive/freejosh/page-press.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-1YearAgo133",
+        "title": "1 Year Ago...",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "opensource_movies",
+          "community"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-1YearAgo133",
+        "detailsUrl": "https://archive.org/details/Insurgent-1YearAgo133",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-1YearAgo133"
+      }
+    },
+    {
+      "key": "Fappy-JoshWolfVideo-772",
+      "handle": "Fappy",
+      "title_slug": "JoshWolfVideo",
+      "blip_id": "772",
+      "urls": [
+        "https://blip.tv/file/get/Fappy-JoshWolfVideo772.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-04-03-post-324.mdx"
+      ],
+      "resolved_via": "archive-org-upload",
+      "resolved_to": {
+        "identifier": "JoshWolfVideoMashUpNINTheHandThatFeeds",
+        "title": "Video Mash-Up - NIN: The Hand That Feeds",
+        "embedUrl": "https://archive.org/embed/JoshWolfVideoMashUpNINTheHandThatFeeds",
+        "detailsUrl": "https://archive.org/details/JoshWolfVideoMashUpNINTheHandThatFeeds",
+        "thumbnailUrl": "https://archive.org/services/img/JoshWolfVideoMashUpNINTheHandThatFeeds",
+        "match_confidence": 1.0
+      }
+    },
+    {
+      "key": "Insurgent-LetsGreenwashThisCity-597",
+      "handle": "Insurgent",
+      "title_slug": "LetsGreenwashThisCity",
+      "blip_id": "597",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-LetsGreenwashThisCity597.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-05-24-post-338.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-SanFranciscoProgressiveConvention-772",
+      "handle": "Insurgent",
+      "title_slug": "SanFranciscoProgressiveConvention",
+      "blip_id": "772",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SanFranciscoProgressiveConvention772.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-06-06-the-san-francisco-progressive-convention.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-SanFranciscoProgressiveConvention-345",
+      "handle": "Insurgent",
+      "title_slug": "SanFranciscoProgressiveConvention",
+      "blip_id": "345",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-SanFranciscoProgressiveConvention345.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-06-07-post-340.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-GettingOnTheBallot-797",
+      "handle": "Insurgent",
+      "title_slug": "GettingOnTheBallot",
+      "blip_id": "797",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-GettingOnTheBallot797.MOV"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-07-12-getting-on-the-ballot.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-JoshWolfForMayor-342",
+      "handle": "Insurgent",
+      "title_slug": "JoshWolfForMayor",
+      "blip_id": "342",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-JoshWolfForMayor342.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-07-23-mayoral-campaign-has-new-web-home-at-joshwolfnet.mdx"
+      ],
+      "resolved_via": "archive-org-upload",
+      "resolved_to": {
+        "identifier": "JoshWolfMatt4Mayor",
+        "title": "Matt 4 Mayor",
+        "embedUrl": "https://archive.org/embed/JoshWolfMatt4Mayor",
+        "detailsUrl": "https://archive.org/details/JoshWolfMatt4Mayor",
+        "thumbnailUrl": "https://archive.org/services/img/JoshWolfMatt4Mayor",
+        "match_confidence": 1.0
+      }
+    },
+    {
+      "key": "Insurgent-TheChickenVsTheWolfMayoralDebate-734",
+      "handle": "Insurgent",
+      "title_slug": "TheChickenVsTheWolfMayoralDebate",
+      "blip_id": "734",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-TheChickenVsTheWolfMayoralDebate734.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-08-01-post-359.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-AnnouncingRUNtv-336",
+      "handle": "Insurgent",
+      "title_slug": "AnnouncingRUNtv",
+      "blip_id": "336",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-AnnouncingRUNtv336.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2007-08-01-post-361.mdx"
+      ],
+      "resolved_via": "ia-blip-collection",
+      "resolved_to": {
+        "identifier": "Insurgent-AnnouncingRUNtv336",
+        "title": "Announcing RUNtv",
+        "creator": null,
+        "date": null,
+        "collection": [
+          "bliptv",
+          "vlogs"
+        ],
+        "mediatype": "movies",
+        "embedUrl": "https://archive.org/embed/Insurgent-AnnouncingRUNtv336",
+        "detailsUrl": "https://archive.org/details/Insurgent-AnnouncingRUNtv336",
+        "thumbnailUrl": "https://archive.org/services/img/Insurgent-AnnouncingRUNtv336"
+      }
+    },
+    {
+      "key": "JoshWolf-SemanalWeek-1431",
+      "handle": "JoshWolf",
+      "title_slug": "SemanalWeek",
+      "blip_id": "1431",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-SemanalWeek1431.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-01-07-post-363.mdx"
+      ]
+    },
+    {
+      "key": "Peraltatv-MeetEddieTheEagle-636",
+      "handle": "Peraltatv",
+      "title_slug": "MeetEddieTheEagle",
+      "blip_id": "636",
+      "urls": [
+        "https://blip.tv/file/get/Peraltatv-MeetEddieTheEagle636.flv"
+      ],
+      "formats": [
+        "flv"
+      ],
+      "source_posts": [
+        "content/archive/2008-01-15-eddie-the-eagle-goes-hyphy.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-SanFranciscoValentinesDayPillowFight-2008691",
+      "handle": "JoshWolf",
+      "title_slug": "SanFranciscoValentinesDayPillowFight",
+      "blip_id": "2008691",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-SanFranciscoValentinesDayPillowFight2008691.flv"
+      ],
+      "formats": [
+        "flv"
+      ],
+      "source_posts": [
+        "content/archive/2008-02-16-post-365.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-BetsyRoseSignsWithCodePinkAtSFPeaceVigil-641",
+      "handle": "JoshWolf",
+      "title_slug": "BetsyRoseSignsWithCodePinkAtSFPeaceVigil",
+      "blip_id": "641",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-BetsyRoseSignsWithCodePinkAtSFPeaceVigil641.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-betsy-rose-signs-with-code-pink-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-CindySheehanSpeaksAtSFPeaceVigil-659",
+      "handle": "JoshWolf",
+      "title_slug": "CindySheehanSpeaksAtSFPeaceVigil",
+      "blip_id": "659",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-CindySheehanSpeaksAtSFPeaceVigil659.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-cindy-sheehan-speaks-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-DanielEllsbergSpeaksAtSFPeaceVigil-675",
+      "handle": "JoshWolf",
+      "title_slug": "DanielEllsbergSpeaksAtSFPeaceVigil",
+      "blip_id": "675",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-DanielEllsbergSpeaksAtSFPeaceVigil675.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-daniel-ellsberg-speaks-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-JoeWheelerSpeaksAtSFPeaceVigil-551",
+      "handle": "JoshWolf",
+      "title_slug": "JoeWheelerSpeaksAtSFPeaceVigil",
+      "blip_id": "551",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-JoeWheelerSpeaksAtSFPeaceVigil551.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-joe-wheeler-speaks-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-JustinRaimondoSpeaksAtSFPeaceVigil-656",
+      "handle": "JoshWolf",
+      "title_slug": "JustinRaimondoSpeaksAtSFPeaceVigil",
+      "blip_id": "656",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-JustinRaimondoSpeaksAtSFPeaceVigil656.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-justin-raimondo-speaks-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-MattGonzalezSpeaksAtSFPeaceVigil-461",
+      "handle": "JoshWolf",
+      "title_slug": "MattGonzalezSpeaksAtSFPeaceVigil",
+      "blip_id": "461",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-MattGonzalezSpeaksAtSFPeaceVigil461.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-matt-gonzalez-speaks-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-ReverendGregStewartSpeaksAtSFPeaceVigil-445",
+      "handle": "JoshWolf",
+      "title_slug": "ReverendGregStewartSpeaksAtSFPeaceVigil",
+      "blip_id": "445",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-ReverendGregStewartSpeaksAtSFPeaceVigil445.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-17-reverend-greg-stewart-speaks-at-sf-peace-vigil.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-JoshWolfDemoReel-455",
+      "handle": "JoshWolf",
+      "title_slug": "JoshWolfDemoReel",
+      "blip_id": "455",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-JoshWolfDemoReel455.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-03-28-josh-wolf-demo-reel.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-ChrisDalyAtTheHumanRightsTorchRelay-937",
+      "handle": "JoshWolf",
+      "title_slug": "ChrisDalyAtTheHumanRightsTorchRelay",
+      "blip_id": "937",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-ChrisDalyAtTheHumanRightsTorchRelay937.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-04-05-chris-daly-at-the-human-rights-torch-relay.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-HumanRightsTorchSanFrancisco-438",
+      "handle": "JoshWolf",
+      "title_slug": "HumanRightsTorchSanFrancisco",
+      "blip_id": "438",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-HumanRightsTorchSanFrancisco438.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-04-05-human-rights-torch-san-francisco.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-KaizarCampwalaIntroducesHimselfToNewsTools-2008682",
+      "handle": "JoshWolf",
+      "title_slug": "KaizarCampwalaIntroducesHimselfToNewsTools",
+      "blip_id": "2008682",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-KaizarCampwalaIntroducesHimselfToNewsTools2008682.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-04-30-kaizar-campwala-introduces-himself-to-news-tools-2008.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-OurWorldMyCountryAsISeeIt-671",
+      "handle": "JoshWolf",
+      "title_slug": "OurWorldMyCountryAsISeeIt",
+      "blip_id": "671",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-OurWorldMyCountryAsISeeIt671.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-05-10-our-world-my-country-as-i-see-it.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-UCBerkeleyTakesActionAgainstTreesit-717",
+      "handle": "JoshWolf",
+      "title_slug": "UCBerkeleyTakesActionAgainstTreesit",
+      "blip_id": "717",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-UCBerkeleyTakesActionAgainstTreesit717.mp3"
+      ],
+      "formats": [
+        "mp3"
+      ],
+      "source_posts": [
+        "content/archive/2008-06-18-post-389.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-OakGroveSupporterJoinsBerkeleyTreeSit-546",
+      "handle": "JoshWolf",
+      "title_slug": "OakGroveSupporterJoinsBerkeleyTreeSit",
+      "blip_id": "546",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-OakGroveSupporterJoinsBerkeleyTreeSit546.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2008-06-19-oak-grove-supporter-joins-berkeley-tree-sit.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-UCBerkeleyPressConferenceAudioOnly-648",
+      "handle": "JoshWolf",
+      "title_slug": "UCBerkeleyPressConferenceAudioOnly",
+      "blip_id": "648",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-UCBerkeleyPressConferenceAudioOnly648.mp3"
+      ],
+      "formats": [
+        "mp3"
+      ],
+      "source_posts": [
+        "content/archive/2008-06-19-post-390.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-WelcomeToFreedoMedia-319",
+      "handle": "JoshWolf",
+      "title_slug": "WelcomeToFreedoMedia",
+      "blip_id": "319",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-WelcomeToFreedoMedia319.m4v"
+      ],
+      "formats": [
+        "m4v"
+      ],
+      "source_posts": [
+        "content/archive/2008-08-01-post-397.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-LenHarrisonsGayMarriageVideo-599",
+      "handle": "JoshWolf",
+      "title_slug": "LenHarrisonsGayMarriageVideo",
+      "blip_id": "599",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-LenHarrisonsGayMarriageVideo599.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2009-05-26-len-harrisons-gay-marriage-video.mdx"
+      ]
+    },
+    {
+      "key": "JoshWolf-LiveWeekDayOne-162",
+      "handle": "JoshWolf",
+      "title_slug": "LiveWeekDayOne",
+      "blip_id": "162",
+      "urls": [
+        "https://blip.tv/file/get/JoshWolf-LiveWeekDayOne162.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/2009-12-08-live-week-day-one.mdx"
+      ]
+    },
+    {
+      "key": "Insurgent-Despotism1946Excerpt-215",
+      "handle": "Insurgent",
+      "title_slug": "Despotism1946Excerpt",
+      "blip_id": "215",
+      "urls": [
+        "https://blip.tv/file/get/Insurgent-Despotism1946Excerpt215.mov"
+      ],
+      "formats": [
+        "mov"
+      ],
+      "source_posts": [
+        "content/archive/cnet/2007-06-16-why-a-democracy-depends-on-a-free-press.mdx"
+      ]
+    }
+  ]
+}
